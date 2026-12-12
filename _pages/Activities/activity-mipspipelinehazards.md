@@ -88,8 +88,7 @@ info:
         - "How many penalty cycles result from stalling the pipeline, on average, per instruction?"          
 
   additional_reading:
-    - link: "https://hackmd.io/@yW7HKRexRASTmH3kBDXQpQ/Sy395BDg5"
-      title: MIPS Architecture Notes        
+    - title: MIPS Architecture Notes (link no longer available)        
         
 tags:
   - mips

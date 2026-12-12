@@ -73,7 +73,7 @@ info:
       title: IEEE 754 Floating Point Standard
     - link: https://www.doc.ic.ac.uk/~eedwards/compsys/float/
       title: Floating Point Arithmetic Examples
-    - link: https://www.itu.dk/~sestoft/bachelor/IEEE754_article.pdf
+    - link: https://web.archive.org/web/20260622145656/https://www.itu.dk/~sestoft/bachelor/IEEE754_article.pdf
       title: "What Every Computer Scientist Should Know about Floating Point"
 
 tags:

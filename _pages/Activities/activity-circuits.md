@@ -17,7 +17,7 @@ info:
 
   models:
     - model: |
-        <a title="Pradana Aumars (talk · contribs), CC0, via Wikimedia Commons" href="https://commons.wikimedia.org/wiki/File:Simplified_NOT_gate_circuit_using_transistor.svg"><img width="256" alt="Simplified NOT gate circuit using transistor" src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Simplified_NOT_gate_circuit_using_transistor.svg/256px-Simplified_NOT_gate_circuit_using_transistor.svg.png"></a>
+        <a title="Pradana Aumars (talk · contribs), CC0, via Wikimedia Commons" href="https://commons.wikimedia.org/wiki/File:Simplified_NOT_gate_circuit_using_transistor.svg"><img width="256" alt="Simplified NOT gate circuit using transistor" src="https://upload.wikimedia.org/wikipedia/commons/a/a0/Simplified_NOT_gate_circuit_using_transistor.svg"></a>
       title: Transistor-based Logic Gates
       questions:
         - "The source current flows through the 10 kilo-ohm resistor (R_1) at the top of the figure.  If current is applied to the transistor (T) at point A, the gate will close and the current will be allowed to pass to ground.  Otherwise, the gate will be open and the current will be forced to flow to the output (S).  If A is high, what is the output on S?  What is the output on S if A is low?" 

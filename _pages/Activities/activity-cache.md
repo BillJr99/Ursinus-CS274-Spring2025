@@ -225,7 +225,7 @@ info:
         - "What is your CPI with and without your secondary cache?"
 
   additional_reading:
-    - link: https://drdobbs.com/parallel/eliminate-false-sharing/217500206
+    - link: https://web.archive.org/web/20240812061927/https://www.drdobbs.com/parallel/eliminate-false-sharing/217500206
       title: "Cache Coherence Across Cores: False Cache Sharing"
     - link: https://en.wikipedia.org/wiki/Locality_of_reference
       title: The Principle of Locality
