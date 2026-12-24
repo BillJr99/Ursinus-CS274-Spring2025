@@ -50,7 +50,6 @@ tags:
 
 Recall the C program to extract the IEEE bit fields from an IEEE 754 `float` data type:
 
-(link no longer available) 
 
 ### What to Do
 
