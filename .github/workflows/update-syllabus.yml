@@ -2,8 +2,9 @@ name: Update ical
 
 on:
   push:
-    branches:
-      - "pi/sem-ci-ical"
+    paths:
+      - "_pages/syllabus.md"
+      - "files/*.ics"
   pull_request:
     paths:
       - "_pages/syllabus.md"
